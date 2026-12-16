@@ -1,0 +1,29 @@
+[
+  [
+    {
+      "id": "A",
+      "size": "small",
+      "units": 2,
+      "draft": 2
+    },
+    {
+      "id": "B",
+      "size": "medium",
+      "units": 4,
+      "draft": 6
+    },
+    {
+      "id": "C",
+      "size": "large",
+      "units": 8,
+      "draft": 8
+    }
+  ],
+  [
+    {
+      "id": "B",
+      "units": 4,
+      "draft": 6
+    }
+  ]
+]
