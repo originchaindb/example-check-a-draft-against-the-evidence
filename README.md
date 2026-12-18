@@ -1,6 +1,6 @@
 # Check a draft against the evidence
 
-**Luggage storage** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3610) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#check-a-draft-against-the-evidence)
+**Luggage storage** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3610)
 
 **Can we catch an invented locker fee?** A travel assistant writes a fee in a sentence. A final comparison with a trusted price table can catch a changed number before the reply goes out.
 
